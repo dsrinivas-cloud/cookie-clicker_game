@@ -1,4 +1,5 @@
 from nicegui import ui
+import os
 playercount = 0
 sugar_cookie = False
 chocolate_chip_cookie = False
